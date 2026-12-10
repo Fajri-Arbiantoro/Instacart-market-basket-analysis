@@ -198,6 +198,7 @@ Its contributions included:
 - Providing hints and reviewing SQL queries without writing the analytical queries.
 - Independently checking query results against the source CSV files.
 - Supporting the preparation of project documentation and portfolio materials.
+- Reorganizing the repository, updating the README, and committing and pushing those changes to GitHub at the author's request. The author reviewed the result.
 
 ### Independent Work
 

@@ -33,6 +33,7 @@ Areas of assistance included:
 - Helping develop analysis briefs and business questions.
 - Providing hints and reviewing independently written SQL queries.
 - Assisting with project planning and GitHub documentation.
+- Reorganizing the repository (moving files into `docs/`, renaming SQL scripts, adding a `.gitignore`), updating the README, and committing and pushing these changes to GitHub at the author's request. The author reviewed the result.
 
 ## 3. Author's Independent Contributions
 
