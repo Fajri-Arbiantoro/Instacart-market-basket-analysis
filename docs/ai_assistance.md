@@ -25,12 +25,12 @@ Areas of assistance included:
 
 ### Claude
 
-Claude was introduced from Assignment 08 onward to provide additional learning and documentation support.
+Claude was introduced from Analysis 08 onward to provide additional learning and documentation support.
 
 Areas of assistance included:
 
 - Explaining SQL concepts and analytical approaches.
-- Helping develop assignment briefs and business questions.
+- Helping develop analysis briefs and business questions.
 - Providing hints and reviewing independently written SQL queries.
 - Assisting with project planning and GitHub documentation.
 
@@ -39,7 +39,7 @@ Areas of assistance included:
 The author was responsible for the core analytical work, including:
 
 - Writing and executing the SQL queries independently.
-- Selecting appropriate SQL clauses and techniques based on the assignment requirements.
+- Selecting appropriate SQL clauses and techniques based on the analysis requirements.
 - Examining and validating query results.
 - Interpreting findings and identifying analytical considerations.
 - Developing business opportunities and recommendations.

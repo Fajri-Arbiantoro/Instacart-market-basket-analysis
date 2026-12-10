@@ -79,7 +79,7 @@ The project is organized into six analytical phases.
 
 **Objective:** Understand general ordering patterns and identify departments and aisles with high product availability and purchasing activity.
 
-| Assignment                             | Business Question                                      |
+| Analysis                             | Business Question                                      |
 | -------------------------------------- | ------------------------------------------------------ |
 | 03. Orders by Day                      | Which day has the highest number of orders?            |
 | 04. Orders by Hour                     | During which hours do customers place the most orders? |
@@ -91,7 +91,7 @@ The project is organized into six analytical phases.
 
 **Objective:** Identify products and categories that contribute significantly to purchasing activity.
 
-| Assignment                            | Business Question                                                                                                 |
+| Analysis                            | Business Question                                                                                                 |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | 08. Top 10 Most Purchased Products    | Which 10 individual products have the highest purchasing activity?                                                |
 | 09. Product Demand Across Departments | Which departments sell a lot from a small range of products, and which sell little from a wide range of products? |
@@ -101,7 +101,7 @@ The project is organized into six analytical phases.
 
 **Objective:** Explore customer ordering patterns and understand how customers interact with the retailer.
 
-| Assignment                     | Business Question                                           |
+| Analysis                     | Business Question                                           |
 | ------------------------------ | ----------------------------------------------------------- |
 | 11. Customer Order Frequency   | How many orders does each customer place?                   |
 | 12. Customer Ordering Patterns | How does ordering behavior vary among customers?            |
@@ -111,12 +111,12 @@ The project is organized into six analytical phases.
 
 **Objective:** Translate analytical results into useful business findings.
 
-| Assignment                          | Business Question                                                                                       |
+| Analysis                          | Business Question                                                                                       |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | 14. Identify Business Opportunities | Based on the previous analysis, what opportunities can the retailer identify to improve its operations? |
 | 15. Final Business Recommendations  | What recommendations can be made to the business based on the findings?                                 |
 
-Assignments 14 and 15 are combined into the final business insights and recommendations.
+Analyses 14 and 15 are combined into the final business insights and recommendations.
 
 ### Phase 6 — Documentation & GitHub Publication
 
@@ -131,32 +131,36 @@ Assignments 14 and 15 are combined into the final business insights and recommen
 
 ## 6. Key Business Findings
 
-*Findings will be documented and updated as part of the final project documentation.*
+Product findings come from `order_products_train`. Customer ordering findings come from the full `orders` table.
 
-The analysis focuses on several areas:
+| Area | Finding |
+| --- | --- |
+| Department demand | Produce has the highest total purchases (409,087) and the highest purchases per product (266.9), without having the widest product range. |
+| Top product | Banana leads in total purchases (18,726) and total reorders (16,557). It accounts for 4.6% of all produce purchases. |
+| Reordering | Organic low fat milk has the highest reorder rate (91.3%) but only 368 total purchases. Six of the top 10 products by reorder rate are labeled "Organic". |
+| Assortment | Snacks has the most products sold (5,020) but only 23.7 purchases per product. Beverages has fewer products (3,526) and 32.3 purchases per product. |
+| Customer behavior | The most common average gap between orders is 14 days (10,172 customers). Customers who shop more often place the most orders, from about 59 orders at a 3-day gap to about 7.6 at a 22-day gap. |
 
-- Overall ordering activity and peak shopping periods.
-- Product availability and purchasing demand across departments.
-- Purchasing frequency across individual products and aisles.
-- Differences in customer ordering frequency.
-- Average time between customer orders.
-- Product reorder frequency and reorder rates.
-
-Detailed findings and their business implications will be available in [`docs/business_findings.md`](docs/business_findings.md).
+Full findings, caveats and recommendations: [`docs/business_findings.md`](docs/business_findings.md).
 
 ## 7. Business Opportunities & Recommendations
 
-The analysis aims to identify potential opportunities in the following areas:
+Recommendations are based on the SQL findings above and separate observed patterns from suggested business actions.
 
-- **Inventory Planning:** Understand product demand and identify products that may require closer inventory monitoring.
-- **Merchandising:** Evaluate product demand relative to the number of products available within departments and aisles.
-- **Customer Behavior:** Understand differences in customer ordering frequency and purchasing intervals.
-- **Product Replenishment:** Identify products with strong repeat-purchase activity.
-- **Operational Improvements:** Use purchasing patterns to support better product availability and shopping experiences.
+1. **Protect availability of high-demand produce**, starting with products like Banana. *Caveat:* the dataset has no stock data, so it cannot show whether stockouts actually happen.
+2. **Test an "Organic" section** to promote high-reorder products. *Caveat:* a high reorder rate on a small number of purchases is a weaker signal than a high rate on a large volume.
+3. **Review the snacks assortment** as a before-and-after test. *Caveat:* removing products may also remove their sales, so a higher purchases-per-product rate is not guaranteed.
 
-Recommendations will be based on the actual SQL findings and will distinguish observed patterns from potential business actions.
+## 8. Repository Structure
 
-## 8. Analytical Limitations
+```
+sql_script/   SQL scripts 00-13, one per analysis
+docs/         Business questions, findings, AI disclosure, master document
+dataset/      Dataset source and scope notes
+reports/      Result screenshots (PDF)
+```
+
+## 9. Analytical Limitations
 
 The project has several limitations:
 
@@ -165,10 +169,9 @@ The project has several limitations:
 - The dataset represents historical purchasing records rather than real-time transactions.
 - The analysis identifies patterns and associations but does not establish causal relationships.
 - Reorder frequency alone does not necessarily indicate customer satisfaction or product preference.
+- `days_since_prior_order` is capped at 30, so the 30-day group means "30 days or more".
 
-Additional limitations will be documented alongside the relevant findings.
-
-## 9. AI Assistance Disclosure
+## 10. AI Assistance Disclosure
 
 AI tools were used as study assistants and project mentors throughout this project.
 
@@ -186,12 +189,12 @@ ChatGPT supported the project from Phase 1, including:
 
 ### Claude (Anthropic)
 
-Claude joined as a study assistant and project mentor from Assignment 08 onward.
+Claude joined as a study assistant and project mentor from Analysis 08 onward.
 
 Its contributions included:
 
-- Explaining new SQL concepts before their application in assignments.
-- Writing and revising assignment briefs and the project plan.
+- Explaining new SQL concepts before their application in analyses.
+- Writing and revising analysis briefs and the project plan.
 - Providing hints and reviewing SQL queries without writing the analytical queries.
 - Independently checking query results against the source CSV files.
 - Supporting the preparation of project documentation and portfolio materials.

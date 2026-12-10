@@ -1,4 +1,4 @@
-# Assignments 14 and 15: Business Opportunities and Recommendations
+# Analyses 14 and 15: Business Opportunities and Recommendations
 
 **Business questions**
 - Based on the previous analysis, what opportunities can the retailer identify to improve its operations?

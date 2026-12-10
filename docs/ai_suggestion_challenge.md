@@ -4,9 +4,9 @@
 
 ### Context
 
-During Assignment 13 — Reordering Behavior, I was ranking the top 10 products by `reorder_rate_pct`, with a minimum purchase threshold of 100 purchases.
+During Analysis 13 — Reordering Behavior, I was ranking the top 10 products by `reorder_rate_pct`, with a minimum purchase threshold of 100 purchases.
 
-The assignment required the results to be ordered by reorder rate in descending order.
+The analysis required the results to be ordered by reorder rate in descending order.
 
 ### 1. AI Suggestions
 

@@ -22,7 +22,7 @@ As the assigned analyst, the responsibility is to explore the available purchasi
 
 ---
 
-## 2. Analytical Questions & Assignments
+## 2. Analytical Questions & Analyses
 
 The project consists of six analytical phases, covering data preparation, exploratory analysis, product demand, customer behavior, and business recommendations.
 
@@ -30,7 +30,7 @@ The project consists of six analytical phases, covering data preparation, explor
 
 **Objective:** Prepare the database and verify that the imported data is suitable for analysis.
 
-### Assignment 01 — Database Setup
+### Analysis 01 — Database Setup
 
 **Tasks:**
 
@@ -41,7 +41,7 @@ The project consists of six analytical phases, covering data preparation, explor
 
 **Status:** Completed
 
-### Assignment 02 — Data Validation
+### Analysis 02 — Data Validation
 
 **Tasks:**
 
@@ -58,7 +58,7 @@ The project consists of six analytical phases, covering data preparation, explor
 
 **Objective:** Understand general ordering patterns and identify product departments and aisles with the highest product availability and purchasing activity.
 
-### Assignment 03 — Orders by Day
+### Analysis 03 — Orders by Day
 
 **Business Question:**
 
@@ -66,7 +66,7 @@ Which day has the highest number of orders?
 
 **Status:** Completed
 
-### Assignment 04 — Orders by Hour
+### Analysis 04 — Orders by Hour
 
 **Business Question:**
 
@@ -74,7 +74,7 @@ During which hours do customers place the most orders?
 
 **Status:** Completed
 
-### Assignment 05 — Product Distribution by Department
+### Analysis 05 — Product Distribution by Department
 
 **Business Question:**
 
@@ -82,7 +82,7 @@ Which product department has the most products?
 
 **Status:** Completed
 
-### Assignment 06 — Purchasing Activity by Department
+### Analysis 06 — Purchasing Activity by Department
 
 **Business Question:**
 
@@ -90,7 +90,7 @@ Which department has the most products purchased?
 
 **Status:** Completed
 
-### Assignment 07 — Purchasing Activity by Aisle
+### Analysis 07 — Purchasing Activity by Aisle
 
 **Business Question:**
 
@@ -104,7 +104,7 @@ Which aisle generates the most product purchases?
 
 **Objective:** Identify products and categories that contribute significantly to purchasing activity.
 
-### Assignment 08 — Top 10 Most Purchased Products
+### Analysis 08 — Top 10 Most Purchased Products
 
 **Business Question:**
 
@@ -131,7 +131,7 @@ Identify popular products that may require closer attention from the merchandisi
 
 **Status:** Completed
 
-### Assignment 09 — Product Demand Across Departments
+### Analysis 09 — Product Demand Across Departments
 
 **Business Question:**
 
@@ -141,7 +141,7 @@ Which departments sell a lot from a small range of products, and which sell litt
 
 Compare demand across departments against the breadth of products each one sells, so the merchandising team can see where shelf space is used well.
 
-This extends Assignment 06, which only ranked departments by total purchases.
+This extends Analysis 06, which only ranked departments by total purchases.
 
 **Analytical Requirements:**
 
@@ -163,7 +163,7 @@ This extends Assignment 06, which only ranked departments by total purchases.
 
 **Status:** Completed
 
-### Assignment 10 — Product Demand Across Aisles
+### Analysis 10 — Product Demand Across Aisles
 
 **Business Question:**
 
@@ -173,7 +173,7 @@ How does purchasing activity vary across individual grocery aisles?
 
 Compare demand per product across aisles, so the merchandising team can explore differences within the catalog.
 
-This extends Assignment 07, which looked at total purchases by aisle.
+This extends Analysis 07, which looked at total purchases by aisle.
 
 **Analytical Requirements:**
 
@@ -201,7 +201,7 @@ This extends Assignment 07, which looked at total purchases by aisle.
 
 **Objective:** Explore customer ordering patterns and understand how customers interact with the retailer.
 
-### Assignment 11 — Customer Order Frequency
+### Analysis 11 — Customer Order Frequency
 
 **Business Question:**
 
@@ -233,7 +233,7 @@ Understand differences in customer ordering frequency.
 
 **Status:** Completed
 
-### Assignment 12 — Customer Ordering Patterns
+### Analysis 12 — Customer Ordering Patterns
 
 **Business Question:**
 
@@ -273,7 +273,7 @@ Explore differences in how often customers come back, to describe shopping activ
 
 **Status:** Completed
 
-### Assignment 13 — Reordering Behavior
+### Analysis 13 — Reordering Behavior
 
 **Business Question:**
 
@@ -311,7 +311,7 @@ Identify products that may have strong repeat-purchase demand.
 
 **Objective:** Translate analytical results into useful business findings.
 
-### Assignment 14 — Identify Business Opportunities
+### Analysis 14 — Identify Business Opportunities
 
 **Business Question:**
 
@@ -323,7 +323,7 @@ Connect product demand, ordering patterns, and customer behavior to potential op
 
 **Status:** Completed
 
-### Assignment 15 — Final Business Recommendations
+### Analysis 15 — Final Business Recommendations
 
 **Business Question:**
 
@@ -333,7 +333,7 @@ What recommendations can be made to the business based on the findings?
 
 Present evidence-based recommendations supported by the SQL analysis.
 
-**Status:** Completed (combined with Assignment 14)
+**Status:** Completed (combined with Analysis 14)
 
 ---
 
@@ -341,7 +341,7 @@ Present evidence-based recommendations supported by the SQL analysis.
 
 **Objective:** Prepare the project for professional portfolio presentation.
 
-### Assignment 16 — SQL Documentation
+### Analysis 16 — SQL Documentation
 
 **Requirements:**
 
@@ -351,7 +351,7 @@ Present evidence-based recommendations supported by the SQL analysis.
 
 **Status:** Completed
 
-### Assignment 17 — Business Findings
+### Analysis 17 — Business Findings
 
 **Requirements:**
 
@@ -362,7 +362,7 @@ Present evidence-based recommendations supported by the SQL analysis.
 
 **Status:** Completed
 
-### Assignment 18 — GitHub Publication
+### Analysis 18 — GitHub Publication
 
 **Requirements:**
 
