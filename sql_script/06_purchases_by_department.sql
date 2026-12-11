@@ -15,7 +15,7 @@ ORDER BY total_purchased DESC;
 /* This analysis helps the business understand the total purchasing activity across different product departments.
 The results show that Produce has the highest number of purchases, with 409,087 purchases, 
 followed by Dairy & Eggs with 217,051 purchases. These findings indicate that Produce and Dairy & Eggs experience 
-the highest purchasing activity among the departments analyzed. This information could help the 
+the highest purchasing activity among the departments. This information could help the 
 business identify which departments may require closer inventory monitoring and better stock planning to 
 reduce the risk of product shortages. However, high purchasing activity alone does not confirm that a 
 department experiences frequent stock shortages. Additional inventory and stock availability 
